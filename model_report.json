@@ -1,0 +1,72 @@
+{
+  "level": "origin-country growth, applied to each origin->host pair",
+  "years_tested": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "error_log_total": {
+    "same as last year": 0.272,
+    "last year + average growth": 0.277,
+    "momentum only": 0.276,
+    "conflict only": 0.268,
+    "climate only": 0.289,
+    "asylum-seekers only": 0.278,
+    "FINAL (momentum + conflict + asylum-seekers)": 0.267,
+    "everything incl. climate": 0.271
+  },
+  "coefficients_per_std": {
+    "mom": 0.016,
+    "c_ev": 0.006,
+    "c_fat": 0.005,
+    "c_chg": 0.03,
+    "lseek": -0.001,
+    "seek_ratio": 0.028
+  },
+  "surge_risk_model": {
+    "definition": "pair up >=25% and >=5,000 people in one year (pairs with >=1,000 refugees the year before)",
+    "tested_pair_years": 513,
+    "surges": 40,
+    "base_rate_pct": 7.8,
+    "auc_momentum_only": 0.654,
+    "auc_final": 0.71,
+    "tier_history": {
+      "High": {
+        "surge_rate_pct": 17.5,
+        "pairs": 103,
+        "surges": 18
+      },
+      "Low": {
+        "surge_rate_pct": 2.4,
+        "pairs": 205,
+        "surges": 5
+      },
+      "Medium": {
+        "surge_rate_pct": 8.3,
+        "pairs": 205,
+        "surges": 17
+      }
+    },
+    "t_low": 0.0739,
+    "t_high": 0.1578
+  },
+  "extra_data_test_from_2010": {
+    "same as last year": 0.272,
+    "final model": 0.276,
+    "final + displaced people (IDPs)": 0.276,
+    "final + food insecurity": 0.278,
+    "final + IDPs + food": 0.277,
+    "IDPs + momentum only": 0.271
+  },
+  "rows": 277,
+  "last_year_used": 2025
+}

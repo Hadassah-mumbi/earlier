@@ -1,0 +1,1580 @@
+country,year,event_type,events,fatalities
+Burundi,2000,Battles,331,2213
+Burundi,2000,Explosions/Remote violence,14,65
+Burundi,2000,Protests,6,0
+Burundi,2000,Riots,1,5
+Burundi,2000,Strategic developments,13,0
+Burundi,2000,Violence against civilians,133,1533
+Burundi,2001,Battles,351,2729
+Burundi,2001,Explosions/Remote violence,24,455
+Burundi,2001,Protests,3,0
+Burundi,2001,Riots,1,0
+Burundi,2001,Strategic developments,23,0
+Burundi,2001,Violence against civilians,228,756
+Burundi,2002,Battles,233,1386
+Burundi,2002,Explosions/Remote violence,30,24
+Burundi,2002,Protests,3,0
+Burundi,2002,Riots,3,1
+Burundi,2002,Strategic developments,2,0
+Burundi,2002,Violence against civilians,161,692
+Burundi,2003,Battles,79,712
+Burundi,2003,Explosions/Remote violence,15,70
+Burundi,2003,Strategic developments,6,0
+Burundi,2003,Violence against civilians,123,848
+Burundi,2004,Battles,46,274
+Burundi,2004,Explosions/Remote violence,6,5
+Burundi,2004,Riots,1,0
+Burundi,2004,Strategic developments,2,0
+Burundi,2004,Violence against civilians,22,234
+Burundi,2005,Battles,22,163
+Burundi,2005,Explosions/Remote violence,11,10
+Burundi,2005,Strategic developments,4,0
+Burundi,2005,Violence against civilians,41,417
+Burundi,2006,Battles,51,115
+Burundi,2006,Explosions/Remote violence,14,11
+Burundi,2006,Protests,1,0
+Burundi,2006,Riots,1,0
+Burundi,2006,Strategic developments,26,0
+Burundi,2006,Violence against civilians,37,45
+Burundi,2007,Battles,16,52
+Burundi,2007,Riots,1,0
+Burundi,2007,Strategic developments,1,0
+Burundi,2007,Violence against civilians,11,11
+Burundi,2008,Battles,44,138
+Burundi,2008,Explosions/Remote violence,8,43
+Burundi,2008,Protests,3,0
+Burundi,2008,Strategic developments,25,0
+Burundi,2008,Violence against civilians,25,16
+Burundi,2009,Battles,15,29
+Burundi,2009,Explosions/Remote violence,16,15
+Burundi,2009,Protests,6,0
+Burundi,2009,Riots,6,3
+Burundi,2009,Strategic developments,1,0
+Burundi,2009,Violence against civilians,31,25
+Burundi,2010,Battles,23,27
+Burundi,2010,Explosions/Remote violence,31,35
+Burundi,2010,Protests,3,0
+Burundi,2010,Riots,3,0
+Burundi,2010,Violence against civilians,39,91
+Burundi,2011,Battles,14,50
+Burundi,2011,Explosions/Remote violence,2,6
+Burundi,2011,Protests,2,0
+Burundi,2011,Violence against civilians,9,56
+Burundi,2012,Battles,4,12
+Burundi,2012,Explosions/Remote violence,4,7
+Burundi,2012,Riots,1,6
+Burundi,2012,Strategic developments,2,0
+Burundi,2012,Violence against civilians,5,8
+Burundi,2013,Battles,3,2
+Burundi,2013,Riots,2,0
+Burundi,2013,Strategic developments,1,0
+Burundi,2013,Violence against civilians,5,14
+Burundi,2014,Battles,20,125
+Burundi,2014,Explosions/Remote violence,5,2
+Burundi,2014,Protests,10,0
+Burundi,2014,Riots,7,2
+Burundi,2014,Strategic developments,7,0
+Burundi,2014,Violence against civilians,29,7
+Burundi,2015,Battles,188,442
+Burundi,2015,Explosions/Remote violence,150,57
+Burundi,2015,Protests,212,13
+Burundi,2015,Riots,243,50
+Burundi,2015,Strategic developments,237,2
+Burundi,2015,Violence against civilians,551,488
+Burundi,2016,Battles,63,41
+Burundi,2016,Explosions/Remote violence,117,48
+Burundi,2016,Protests,94,0
+Burundi,2016,Riots,28,9
+Burundi,2016,Strategic developments,221,1
+Burundi,2016,Violence against civilians,668,353
+Burundi,2017,Battles,24,9
+Burundi,2017,Explosions/Remote violence,45,36
+Burundi,2017,Protests,119,0
+Burundi,2017,Riots,49,29
+Burundi,2017,Strategic developments,12,0
+Burundi,2017,Violence against civilians,592,209
+Burundi,2018,Battles,42,36
+Burundi,2018,Explosions/Remote violence,51,34
+Burundi,2018,Protests,85,0
+Burundi,2018,Riots,58,29
+Burundi,2018,Strategic developments,51,0
+Burundi,2018,Violence against civilians,670,229
+Burundi,2019,Battles,82,104
+Burundi,2019,Explosions/Remote violence,29,12
+Burundi,2019,Protests,51,0
+Burundi,2019,Riots,46,22
+Burundi,2019,Strategic developments,87,0
+Burundi,2019,Violence against civilians,500,165
+Burundi,2020,Battles,64,133
+Burundi,2020,Explosions/Remote violence,17,9
+Burundi,2020,Protests,9,0
+Burundi,2020,Riots,50,12
+Burundi,2020,Strategic developments,100,0
+Burundi,2020,Violence against civilians,412,178
+Burundi,2021,Battles,49,71
+Burundi,2021,Explosions/Remote violence,25,22
+Burundi,2021,Protests,9,0
+Burundi,2021,Riots,44,20
+Burundi,2021,Strategic developments,34,0
+Burundi,2021,Violence against civilians,445,190
+Burundi,2022,Battles,44,101
+Burundi,2022,Explosions/Remote violence,6,4
+Burundi,2022,Protests,56,0
+Burundi,2022,Riots,36,14
+Burundi,2022,Strategic developments,40,0
+Burundi,2022,Violence against civilians,289,147
+Burundi,2023,Battles,21,66
+Burundi,2023,Explosions/Remote violence,2,1
+Burundi,2023,Protests,9,1
+Burundi,2023,Riots,42,27
+Burundi,2023,Strategic developments,49,21
+Burundi,2023,Violence against civilians,204,79
+Burundi,2024,Battles,21,36
+Burundi,2024,Explosions/Remote violence,14,14
+Burundi,2024,Protests,10,1
+Burundi,2024,Riots,30,18
+Burundi,2024,Strategic developments,72,0
+Burundi,2024,Violence against civilians,232,99
+Burundi,2025,Battles,11,116
+Burundi,2025,Explosions/Remote violence,7,5
+Burundi,2025,Protests,5,0
+Burundi,2025,Riots,16,8
+Burundi,2025,Strategic developments,87,1
+Burundi,2025,Violence against civilians,226,95
+Burundi,2026,Battles,8,9
+Burundi,2026,Explosions/Remote violence,10,11
+Burundi,2026,Protests,3,0
+Burundi,2026,Riots,29,16
+Burundi,2026,Strategic developments,79,0
+Burundi,2026,Violence against civilians,131,40
+DRC,2000,Battles,99,670
+DRC,2000,Explosions/Remote violence,17,113
+DRC,2000,Protests,1,0
+DRC,2000,Riots,1,0
+DRC,2000,Strategic developments,1,0
+DRC,2000,Violence against civilians,17,72
+DRC,2001,Battles,174,1406
+DRC,2001,Explosions/Remote violence,10,12
+DRC,2001,Protests,6,0
+DRC,2001,Riots,20,821
+DRC,2001,Strategic developments,52,0
+DRC,2001,Violence against civilians,66,582
+DRC,2002,Battles,182,4186
+DRC,2002,Explosions/Remote violence,7,8
+DRC,2002,Protests,2,0
+DRC,2002,Riots,8,20
+DRC,2002,Strategic developments,59,0
+DRC,2002,Violence against civilians,76,1409
+DRC,2003,Battles,208,2491
+DRC,2003,Protests,3,0
+DRC,2003,Riots,3,2
+DRC,2003,Strategic developments,2,0
+DRC,2003,Violence against civilians,51,900
+DRC,2004,Battles,131,224
+DRC,2004,Protests,12,1
+DRC,2004,Riots,19,23
+DRC,2004,Strategic developments,19,0
+DRC,2004,Violence against civilians,51,152
+DRC,2005,Battles,136,253
+DRC,2005,Explosions/Remote violence,2,6
+DRC,2005,Protests,11,0
+DRC,2005,Riots,20,30
+DRC,2005,Strategic developments,34,0
+DRC,2005,Violence against civilians,100,276
+DRC,2006,Battles,211,328
+DRC,2006,Riots,2,13
+DRC,2006,Strategic developments,23,0
+DRC,2006,Violence against civilians,90,71
+DRC,2007,Battles,159,273
+DRC,2007,Explosions/Remote violence,3,10
+DRC,2007,Protests,9,0
+DRC,2007,Riots,8,6
+DRC,2007,Strategic developments,29,0
+DRC,2007,Violence against civilians,51,96
+DRC,2008,Battles,286,240
+DRC,2008,Explosions/Remote violence,1,0
+DRC,2008,Protests,6,0
+DRC,2008,Riots,4,1
+DRC,2008,Strategic developments,29,0
+DRC,2008,Violence against civilians,116,2038
+DRC,2009,Battles,265,3085
+DRC,2009,Explosions/Remote violence,4,63
+DRC,2009,Protests,2,0
+DRC,2009,Riots,6,0
+DRC,2009,Strategic developments,45,0
+DRC,2009,Violence against civilians,330,2067
+DRC,2010,Battles,78,509
+DRC,2010,Explosions/Remote violence,1,5
+DRC,2010,Protests,4,0
+DRC,2010,Riots,7,4
+DRC,2010,Strategic developments,8,0
+DRC,2010,Violence against civilians,194,843
+DRC,2011,Battles,272,389
+DRC,2011,Explosions/Remote violence,2,16
+DRC,2011,Protests,51,0
+DRC,2011,Riots,59,38
+DRC,2011,Strategic developments,106,0
+DRC,2011,Violence against civilians,360,250
+DRC,2012,Battles,354,778
+DRC,2012,Explosions/Remote violence,17,30
+DRC,2012,Protests,50,0
+DRC,2012,Riots,41,15
+DRC,2012,Strategic developments,191,0
+DRC,2012,Violence against civilians,372,559
+DRC,2013,Battles,377,1098
+DRC,2013,Explosions/Remote violence,18,77
+DRC,2013,Protests,39,0
+DRC,2013,Riots,35,16
+DRC,2013,Strategic developments,88,0
+DRC,2013,Violence against civilians,275,787
+DRC,2014,Battles,356,597
+DRC,2014,Explosions/Remote violence,14,10
+DRC,2014,Protests,121,3
+DRC,2014,Riots,78,36
+DRC,2014,Strategic developments,119,0
+DRC,2014,Violence against civilians,347,575
+DRC,2015,Battles,294,776
+DRC,2015,Explosions/Remote violence,6,13
+DRC,2015,Protests,141,0
+DRC,2015,Riots,80,65
+DRC,2015,Strategic developments,70,0
+DRC,2015,Violence against civilians,250,936
+DRC,2016,Battles,341,925
+DRC,2016,Explosions/Remote violence,7,4
+DRC,2016,Protests,143,1
+DRC,2016,Riots,104,144
+DRC,2016,Strategic developments,115,0
+DRC,2016,Violence against civilians,272,746
+DRC,2017,Battles,451,1356
+DRC,2017,Explosions/Remote violence,7,108
+DRC,2017,Protests,139,2
+DRC,2017,Riots,92,77
+DRC,2017,Strategic developments,103,0
+DRC,2017,Violence against civilians,279,1625
+DRC,2018,Battles,672,1827
+DRC,2018,Explosions/Remote violence,9,9
+DRC,2018,Protests,136,18
+DRC,2018,Riots,126,46
+DRC,2018,Strategic developments,237,0
+DRC,2018,Violence against civilians,801,1362
+DRC,2019,Battles,966,2453
+DRC,2019,Explosions/Remote violence,13,15
+DRC,2019,Protests,546,8
+DRC,2019,Riots,214,127
+DRC,2019,Strategic developments,487,0
+DRC,2019,Violence against civilians,1407,1984
+DRC,2020,Battles,1433,3705
+DRC,2020,Explosions/Remote violence,5,1
+DRC,2020,Protests,518,3
+DRC,2020,Riots,344,209
+DRC,2020,Strategic developments,452,4
+DRC,2020,Violence against civilians,1771,2849
+DRC,2021,Battles,1917,3994
+DRC,2021,Explosions/Remote violence,60,126
+DRC,2021,Protests,458,35
+DRC,2021,Riots,415,294
+DRC,2021,Strategic developments,465,0
+DRC,2021,Violence against civilians,1967,3220
+DRC,2022,Battles,1888,3560
+DRC,2022,Explosions/Remote violence,97,122
+DRC,2022,Protests,337,11
+DRC,2022,Riots,373,270
+DRC,2022,Strategic developments,646,10
+DRC,2022,Violence against civilians,2216,4168
+DRC,2023,Battles,1149,1821
+DRC,2023,Explosions/Remote violence,67,101
+DRC,2023,Protests,230,61
+DRC,2023,Riots,287,154
+DRC,2023,Strategic developments,725,1
+DRC,2023,Violence against civilians,1257,3412
+DRC,2024,Battles,1088,1576
+DRC,2024,Explosions/Remote violence,194,295
+DRC,2024,Protests,339,8
+DRC,2024,Riots,226,350
+DRC,2024,Strategic developments,630,0
+DRC,2024,Violence against civilians,863,2959
+DRC,2025,Battles,1916,3173
+DRC,2025,Explosions/Remote violence,205,284
+DRC,2025,Protests,217,9
+DRC,2025,Riots,270,423
+DRC,2025,Strategic developments,1044,1
+DRC,2025,Violence against civilians,1109,3512
+DRC,2026,Battles,1424,1464
+DRC,2026,Explosions/Remote violence,249,423
+DRC,2026,Protests,192,13
+DRC,2026,Riots,263,165
+DRC,2026,Strategic developments,739,7
+DRC,2026,Violence against civilians,778,1918
+Djibouti,2000,Battles,1,0
+Djibouti,2001,Riots,1,0
+Djibouti,2001,Strategic developments,1,0
+Djibouti,2002,Battles,1,2
+Djibouti,2003,Protests,1,0
+Djibouti,2004,Explosions/Remote violence,1,0
+Djibouti,2004,Strategic developments,1,0
+Djibouti,2005,Protests,1,0
+Djibouti,2005,Riots,1,0
+Djibouti,2006,Riots,1,0
+Djibouti,2006,Violence against civilians,2,0
+Djibouti,2007,Strategic developments,1,0
+Djibouti,2007,Violence against civilians,1,0
+Djibouti,2008,Battles,1,0
+Djibouti,2008,Violence against civilians,1,10
+Djibouti,2009,Battles,4,4
+Djibouti,2009,Explosions/Remote violence,2,0
+Djibouti,2010,Battles,5,3
+Djibouti,2010,Explosions/Remote violence,2,0
+Djibouti,2010,Protests,2,0
+Djibouti,2010,Violence against civilians,1,0
+Djibouti,2011,Protests,6,3
+Djibouti,2012,Battles,1,0
+Djibouti,2012,Protests,1,1
+Djibouti,2013,Protests,3,0
+Djibouti,2013,Riots,3,6
+Djibouti,2013,Strategic developments,1,0
+Djibouti,2013,Violence against civilians,4,0
+Djibouti,2014,Battles,8,8
+Djibouti,2014,Explosions/Remote violence,1,3
+Djibouti,2014,Protests,1,0
+Djibouti,2014,Strategic developments,4,0
+Djibouti,2014,Violence against civilians,8,0
+Djibouti,2015,Battles,1,27
+Djibouti,2015,Protests,2,0
+Djibouti,2015,Strategic developments,2,0
+Djibouti,2015,Violence against civilians,4,0
+Djibouti,2016,Battles,2,0
+Djibouti,2016,Protests,1,0
+Djibouti,2016,Violence against civilians,2,0
+Djibouti,2017,Protests,2,0
+Djibouti,2017,Riots,1,0
+Djibouti,2017,Violence against civilians,2,0
+Djibouti,2018,Riots,1,0
+Djibouti,2018,Strategic developments,2,0
+Djibouti,2019,Battles,1,0
+Djibouti,2019,Protests,6,0
+Djibouti,2019,Riots,2,0
+Djibouti,2019,Strategic developments,3,0
+Djibouti,2019,Violence against civilians,6,4
+Djibouti,2020,Battles,1,0
+Djibouti,2020,Protests,29,0
+Djibouti,2020,Riots,2,0
+Djibouti,2020,Strategic developments,3,0
+Djibouti,2020,Violence against civilians,1,0
+Djibouti,2021,Battles,5,3
+Djibouti,2021,Explosions/Remote violence,1,1
+Djibouti,2021,Protests,18,0
+Djibouti,2021,Riots,1,0
+Djibouti,2021,Strategic developments,1,0
+Djibouti,2021,Violence against civilians,3,1
+Djibouti,2022,Battles,1,7
+Djibouti,2022,Protests,5,0
+Djibouti,2022,Violence against civilians,2,0
+Djibouti,2023,Protests,3,0
+Djibouti,2023,Riots,9,17
+Djibouti,2023,Strategic developments,4,0
+Djibouti,2024,Explosions/Remote violence,1,0
+Djibouti,2024,Strategic developments,6,46
+Djibouti,2024,Violence against civilians,1,1
+Djibouti,2025,Strategic developments,1,0
+Djibouti,2026,Battles,3,0
+Djibouti,2026,Explosions/Remote violence,1,4
+Djibouti,2026,Strategic developments,3,0
+Djibouti,2026,Violence against civilians,2,0
+Eritrea,2000,Battles,41,164
+Eritrea,2000,Explosions/Remote violence,19,1
+Eritrea,2000,Protests,4,0
+Eritrea,2000,Strategic developments,12,0
+Eritrea,2000,Violence against civilians,1,12
+Eritrea,2001,Battles,2,1
+Eritrea,2001,Violence against civilians,1,1
+Eritrea,2002,Violence against civilians,1,1
+Eritrea,2003,Explosions/Remote violence,3,18
+Eritrea,2003,Violence against civilians,4,6
+Eritrea,2004,Explosions/Remote violence,2,31
+Eritrea,2004,Violence against civilians,3,25
+Eritrea,2005,Battles,1,4
+Eritrea,2005,Strategic developments,2,0
+Eritrea,2005,Violence against civilians,1,161
+Eritrea,2006,Explosions/Remote violence,2,1
+Eritrea,2006,Strategic developments,6,0
+Eritrea,2006,Violence against civilians,1,1
+Eritrea,2007,Battles,2,4
+Eritrea,2007,Explosions/Remote violence,1,0
+Eritrea,2007,Strategic developments,1,0
+Eritrea,2007,Violence against civilians,1,1
+Eritrea,2008,Battles,10,31
+Eritrea,2008,Explosions/Remote violence,2,52
+Eritrea,2008,Strategic developments,5,0
+Eritrea,2008,Violence against civilians,4,167
+Eritrea,2009,Battles,2,52
+Eritrea,2009,Strategic developments,1,0
+Eritrea,2009,Violence against civilians,7,9
+Eritrea,2010,Battles,1,18
+Eritrea,2011,Battles,4,9
+Eritrea,2012,Battles,2,0
+Eritrea,2012,Riots,1,0
+Eritrea,2012,Strategic developments,2,0
+Eritrea,2012,Violence against civilians,1,0
+Eritrea,2013,Battles,1,80
+Eritrea,2013,Explosions/Remote violence,1,0
+Eritrea,2013,Strategic developments,4,0
+Eritrea,2013,Violence against civilians,2,38
+Eritrea,2014,Protests,2,0
+Eritrea,2014,Violence against civilians,1,10
+Eritrea,2015,Battles,2,3
+Eritrea,2015,Explosions/Remote violence,3,0
+Eritrea,2016,Battles,3,35
+Eritrea,2016,Explosions/Remote violence,1,0
+Eritrea,2016,Strategic developments,1,0
+Eritrea,2016,Violence against civilians,2,2
+Eritrea,2017,Protests,1,0
+Eritrea,2017,Riots,3,0
+Eritrea,2017,Strategic developments,2,0
+Eritrea,2017,Violence against civilians,1,1
+Eritrea,2018,Protests,1,0
+Eritrea,2018,Strategic developments,3,0
+Eritrea,2018,Violence against civilians,2,1
+Eritrea,2019,Strategic developments,4,0
+Eritrea,2020,Explosions/Remote violence,4,0
+Eritrea,2020,Strategic developments,3,0
+Eritrea,2020,Violence against civilians,2,1
+Eritrea,2021,Strategic developments,2,0
+Eritrea,2021,Violence against civilians,2,0
+Eritrea,2022,Battles,2,0
+Eritrea,2022,Explosions/Remote violence,1,0
+Eritrea,2022,Strategic developments,10,0
+Eritrea,2022,Violence against civilians,1,0
+Eritrea,2023,Explosions/Remote violence,1,1
+Eritrea,2023,Strategic developments,6,0
+Eritrea,2024,Battles,1,0
+Eritrea,2024,Explosions/Remote violence,1,0
+Eritrea,2024,Strategic developments,11,0
+Eritrea,2024,Violence against civilians,1,0
+Eritrea,2025,Protests,1,0
+Eritrea,2025,Strategic developments,12,0
+Eritrea,2025,Violence against civilians,2,1
+Eritrea,2026,Battles,4,0
+Eritrea,2026,Explosions/Remote violence,4,5
+Eritrea,2026,Strategic developments,13,0
+Ethiopia,2000,Battles,130,1398
+Ethiopia,2000,Explosions/Remote violence,6,20
+Ethiopia,2000,Riots,10,1
+Ethiopia,2000,Strategic developments,1,0
+Ethiopia,2000,Violence against civilians,2,1
+Ethiopia,2001,Battles,31,768
+Ethiopia,2001,Explosions/Remote violence,1,3
+Ethiopia,2001,Protests,2,0
+Ethiopia,2001,Riots,8,81
+Ethiopia,2001,Strategic developments,2,0
+Ethiopia,2001,Violence against civilians,8,42
+Ethiopia,2002,Battles,176,3647
+Ethiopia,2002,Explosions/Remote violence,9,67
+Ethiopia,2002,Protests,2,28
+Ethiopia,2002,Riots,13,42
+Ethiopia,2002,Strategic developments,1,0
+Ethiopia,2002,Violence against civilians,35,408
+Ethiopia,2003,Battles,93,659
+Ethiopia,2003,Explosions/Remote violence,6,11
+Ethiopia,2003,Riots,1,0
+Ethiopia,2003,Violence against civilians,12,124
+Ethiopia,2004,Battles,100,917
+Ethiopia,2004,Explosions/Remote violence,3,1
+Ethiopia,2004,Protests,11,0
+Ethiopia,2004,Violence against civilians,10,83
+Ethiopia,2005,Battles,70,1117
+Ethiopia,2005,Explosions/Remote violence,3,9
+Ethiopia,2005,Protests,34,71
+Ethiopia,2005,Riots,5,13
+Ethiopia,2005,Strategic developments,1,0
+Ethiopia,2005,Violence against civilians,16,73
+Ethiopia,2006,Battles,28,354
+Ethiopia,2006,Explosions/Remote violence,1,0
+Ethiopia,2006,Protests,24,0
+Ethiopia,2006,Riots,16,1
+Ethiopia,2006,Strategic developments,1,0
+Ethiopia,2006,Violence against civilians,17,11
+Ethiopia,2007,Battles,31,1192
+Ethiopia,2007,Explosions/Remote violence,5,157
+Ethiopia,2007,Protests,1,0
+Ethiopia,2007,Strategic developments,4,0
+Ethiopia,2007,Violence against civilians,5,74
+Ethiopia,2008,Battles,81,604
+Ethiopia,2008,Explosions/Remote violence,11,9
+Ethiopia,2008,Protests,1,0
+Ethiopia,2008,Strategic developments,1,0
+Ethiopia,2008,Violence against civilians,17,26
+Ethiopia,2009,Battles,83,1857
+Ethiopia,2009,Explosions/Remote violence,2,14
+Ethiopia,2009,Protests,2,0
+Ethiopia,2009,Riots,1,0
+Ethiopia,2009,Strategic developments,3,0
+Ethiopia,2009,Violence against civilians,11,11
+Ethiopia,2010,Battles,120,1453
+Ethiopia,2010,Explosions/Remote violence,3,7
+Ethiopia,2010,Protests,4,0
+Ethiopia,2010,Riots,1,0
+Ethiopia,2010,Strategic developments,10,0
+Ethiopia,2010,Violence against civilians,51,108
+Ethiopia,2011,Battles,58,502
+Ethiopia,2011,Explosions/Remote violence,3,0
+Ethiopia,2011,Protests,2,2
+Ethiopia,2011,Riots,1,1
+Ethiopia,2011,Strategic developments,4,0
+Ethiopia,2011,Violence against civilians,17,150
+Ethiopia,2012,Battles,80,683
+Ethiopia,2012,Explosions/Remote violence,2,34
+Ethiopia,2012,Protests,29,0
+Ethiopia,2012,Riots,8,11
+Ethiopia,2012,Strategic developments,7,0
+Ethiopia,2012,Violence against civilians,37,202
+Ethiopia,2013,Battles,81,393
+Ethiopia,2013,Explosions/Remote violence,3,28
+Ethiopia,2013,Protests,15,0
+Ethiopia,2013,Riots,13,31
+Ethiopia,2013,Strategic developments,5,2
+Ethiopia,2013,Violence against civilians,19,85
+Ethiopia,2014,Battles,33,237
+Ethiopia,2014,Explosions/Remote violence,2,2
+Ethiopia,2014,Protests,75,37
+Ethiopia,2014,Riots,4,16
+Ethiopia,2014,Strategic developments,7,0
+Ethiopia,2014,Violence against civilians,11,43
+Ethiopia,2015,Battles,66,566
+Ethiopia,2015,Explosions/Remote violence,4,16
+Ethiopia,2015,Protests,288,167
+Ethiopia,2015,Riots,9,12
+Ethiopia,2015,Strategic developments,2,0
+Ethiopia,2015,Violence against civilians,17,52
+Ethiopia,2016,Battles,151,1057
+Ethiopia,2016,Explosions/Remote violence,12,15
+Ethiopia,2016,Protests,785,484
+Ethiopia,2016,Riots,106,263
+Ethiopia,2016,Strategic developments,27,0
+Ethiopia,2016,Violence against civilians,137,772
+Ethiopia,2017,Battles,156,822
+Ethiopia,2017,Explosions/Remote violence,18,2
+Ethiopia,2017,Protests,152,50
+Ethiopia,2017,Riots,57,81
+Ethiopia,2017,Strategic developments,20,0
+Ethiopia,2017,Violence against civilians,102,326
+Ethiopia,2018,Battles,140,731
+Ethiopia,2018,Explosions/Remote violence,8,22
+Ethiopia,2018,Protests,295,83
+Ethiopia,2018,Riots,72,174
+Ethiopia,2018,Strategic developments,97,0
+Ethiopia,2018,Violence against civilians,264,574
+Ethiopia,2019,Battles,44,188
+Ethiopia,2019,Explosions/Remote violence,6,17
+Ethiopia,2019,Protests,133,41
+Ethiopia,2019,Riots,67,133
+Ethiopia,2019,Strategic developments,15,0
+Ethiopia,2019,Violence against civilians,53,288
+Ethiopia,2020,Battles,348,1680
+Ethiopia,2020,Explosions/Remote violence,23,245
+Ethiopia,2020,Protests,78,83
+Ethiopia,2020,Riots,46,137
+Ethiopia,2020,Strategic developments,18,0
+Ethiopia,2020,Violence against civilians,203,2221
+Ethiopia,2021,Battles,1040,4745
+Ethiopia,2021,Explosions/Remote violence,105,482
+Ethiopia,2021,Protests,197,7
+Ethiopia,2021,Riots,13,30
+Ethiopia,2021,Strategic developments,139,0
+Ethiopia,2021,Violence against civilians,411,3274
+Ethiopia,2022,Battles,703,3284
+Ethiopia,2022,Explosions/Remote violence,98,556
+Ethiopia,2022,Protests,132,9
+Ethiopia,2022,Riots,40,44
+Ethiopia,2022,Strategic developments,177,0
+Ethiopia,2022,Violence against civilians,458,2564
+Ethiopia,2023,Battles,832,2219
+Ethiopia,2023,Explosions/Remote violence,62,378
+Ethiopia,2023,Protests,165,31
+Ethiopia,2023,Riots,41,45
+Ethiopia,2023,Strategic developments,195,3
+Ethiopia,2023,Violence against civilians,494,1137
+Ethiopia,2024,Battles,1714,5163
+Ethiopia,2024,Explosions/Remote violence,128,453
+Ethiopia,2024,Protests,119,8
+Ethiopia,2024,Riots,8,6
+Ethiopia,2024,Strategic developments,350,13
+Ethiopia,2024,Violence against civilians,699,1870
+Ethiopia,2025,Battles,1628,4806
+Ethiopia,2025,Explosions/Remote violence,81,375
+Ethiopia,2025,Protests,244,2
+Ethiopia,2025,Riots,20,21
+Ethiopia,2025,Strategic developments,376,5
+Ethiopia,2025,Violence against civilians,537,1123
+Ethiopia,2026,Battles,1807,5648
+Ethiopia,2026,Explosions/Remote violence,158,400
+Ethiopia,2026,Protests,160,1
+Ethiopia,2026,Riots,16,14
+Ethiopia,2026,Strategic developments,432,7
+Ethiopia,2026,Violence against civilians,444,926
+Kenya,2000,Battles,61,120
+Kenya,2000,Explosions/Remote violence,3,1
+Kenya,2000,Protests,18,0
+Kenya,2000,Riots,34,6
+Kenya,2000,Violence against civilians,71,322
+Kenya,2001,Battles,92,364
+Kenya,2001,Protests,10,0
+Kenya,2001,Riots,15,64
+Kenya,2001,Strategic developments,3,0
+Kenya,2001,Violence against civilians,42,198
+Kenya,2002,Battles,60,118
+Kenya,2002,Explosions/Remote violence,4,28
+Kenya,2002,Protests,21,0
+Kenya,2002,Riots,41,7
+Kenya,2002,Strategic developments,2,0
+Kenya,2002,Violence against civilians,88,285
+Kenya,2003,Battles,27,77
+Kenya,2003,Explosions/Remote violence,3,3
+Kenya,2003,Protests,40,3
+Kenya,2003,Riots,44,20
+Kenya,2003,Strategic developments,4,0
+Kenya,2003,Violence against civilians,41,57
+Kenya,2004,Battles,20,56
+Kenya,2004,Protests,51,0
+Kenya,2004,Riots,38,8
+Kenya,2004,Strategic developments,4,0
+Kenya,2004,Violence against civilians,35,120
+Kenya,2005,Battles,46,146
+Kenya,2005,Protests,17,0
+Kenya,2005,Riots,24,3
+Kenya,2005,Strategic developments,1,0
+Kenya,2005,Violence against civilians,73,204
+Kenya,2006,Battles,33,136
+Kenya,2006,Protests,31,0
+Kenya,2006,Riots,24,55
+Kenya,2006,Violence against civilians,52,113
+Kenya,2007,Battles,102,388
+Kenya,2007,Explosions/Remote violence,6,3
+Kenya,2007,Protests,60,0
+Kenya,2007,Riots,148,310
+Kenya,2007,Strategic developments,1,0
+Kenya,2007,Violence against civilians,144,345
+Kenya,2008,Battles,95,448
+Kenya,2008,Explosions/Remote violence,2,71
+Kenya,2008,Protests,36,1
+Kenya,2008,Riots,121,54
+Kenya,2008,Strategic developments,7,0
+Kenya,2008,Violence against civilians,152,499
+Kenya,2009,Battles,45,114
+Kenya,2009,Protests,25,0
+Kenya,2009,Riots,19,12
+Kenya,2009,Strategic developments,5,0
+Kenya,2009,Violence against civilians,47,60
+Kenya,2010,Battles,36,122
+Kenya,2010,Explosions/Remote violence,3,10
+Kenya,2010,Protests,45,1
+Kenya,2010,Riots,22,19
+Kenya,2010,Strategic developments,9,0
+Kenya,2010,Violence against civilians,47,68
+Kenya,2011,Battles,35,69
+Kenya,2011,Explosions/Remote violence,24,35
+Kenya,2011,Protests,31,1
+Kenya,2011,Riots,11,8
+Kenya,2011,Strategic developments,16,0
+Kenya,2011,Violence against civilians,48,113
+Kenya,2012,Battles,70,144
+Kenya,2012,Explosions/Remote violence,46,45
+Kenya,2012,Protests,72,0
+Kenya,2012,Riots,71,44
+Kenya,2012,Strategic developments,29,0
+Kenya,2012,Violence against civilians,103,284
+Kenya,2013,Battles,95,250
+Kenya,2013,Explosions/Remote violence,19,29
+Kenya,2013,Protests,193,0
+Kenya,2013,Riots,152,89
+Kenya,2013,Strategic developments,15,6
+Kenya,2013,Violence against civilians,182,399
+Kenya,2014,Battles,72,241
+Kenya,2014,Explosions/Remote violence,31,51
+Kenya,2014,Protests,168,1
+Kenya,2014,Riots,122,65
+Kenya,2014,Strategic developments,9,1
+Kenya,2014,Violence against civilians,75,256
+Kenya,2015,Battles,42,156
+Kenya,2015,Explosions/Remote violence,11,26
+Kenya,2015,Protests,110,1
+Kenya,2015,Riots,120,50
+Kenya,2015,Strategic developments,15,0
+Kenya,2015,Violence against civilians,55,297
+Kenya,2016,Battles,49,111
+Kenya,2016,Explosions/Remote violence,12,34
+Kenya,2016,Protests,96,6
+Kenya,2016,Riots,112,42
+Kenya,2016,Strategic developments,10,0
+Kenya,2016,Violence against civilians,43,66
+Kenya,2017,Battles,102,255
+Kenya,2017,Explosions/Remote violence,27,70
+Kenya,2017,Protests,239,14
+Kenya,2017,Riots,381,139
+Kenya,2017,Strategic developments,44,0
+Kenya,2017,Violence against civilians,184,305
+Kenya,2018,Battles,88,160
+Kenya,2018,Explosions/Remote violence,25,50
+Kenya,2018,Protests,204,4
+Kenya,2018,Riots,178,93
+Kenya,2018,Strategic developments,34,0
+Kenya,2018,Violence against civilians,134,144
+Kenya,2019,Battles,51,109
+Kenya,2019,Explosions/Remote violence,7,25
+Kenya,2019,Protests,188,0
+Kenya,2019,Riots,133,78
+Kenya,2019,Strategic developments,18,0
+Kenya,2019,Violence against civilians,121,179
+Kenya,2020,Battles,80,146
+Kenya,2020,Explosions/Remote violence,12,11
+Kenya,2020,Protests,181,4
+Kenya,2020,Riots,179,103
+Kenya,2020,Strategic developments,18,4
+Kenya,2020,Violence against civilians,131,99
+Kenya,2021,Battles,86,194
+Kenya,2021,Explosions/Remote violence,17,45
+Kenya,2021,Protests,171,2
+Kenya,2021,Riots,232,92
+Kenya,2021,Strategic developments,27,18
+Kenya,2021,Violence against civilians,126,152
+Kenya,2022,Battles,145,167
+Kenya,2022,Explosions/Remote violence,29,70
+Kenya,2022,Protests,572,8
+Kenya,2022,Riots,667,214
+Kenya,2022,Strategic developments,199,4
+Kenya,2022,Violence against civilians,273,243
+Kenya,2023,Battles,203,303
+Kenya,2023,Explosions/Remote violence,45,107
+Kenya,2023,Protests,938,11
+Kenya,2023,Riots,730,256
+Kenya,2023,Strategic developments,299,4
+Kenya,2023,Violence against civilians,353,329
+Kenya,2024,Battles,177,235
+Kenya,2024,Explosions/Remote violence,24,62
+Kenya,2024,Protests,1690,5
+Kenya,2024,Riots,906,338
+Kenya,2024,Strategic developments,292,10
+Kenya,2024,Violence against civilians,274,148
+Kenya,2025,Battles,156,200
+Kenya,2025,Explosions/Remote violence,26,60
+Kenya,2025,Protests,1396,10
+Kenya,2025,Riots,1224,493
+Kenya,2025,Strategic developments,317,2
+Kenya,2025,Violence against civilians,313,211
+Kenya,2026,Battles,207,243
+Kenya,2026,Explosions/Remote violence,18,21
+Kenya,2026,Protests,1197,6
+Kenya,2026,Riots,1004,349
+Kenya,2026,Strategic developments,308,0
+Kenya,2026,Violence against civilians,241,166
+Rwanda,2000,Battles,3,156
+Rwanda,2000,Strategic developments,1,0
+Rwanda,2000,Violence against civilians,12,22
+Rwanda,2001,Battles,23,949
+Rwanda,2001,Violence against civilians,4,3
+Rwanda,2002,Battles,2,0
+Rwanda,2002,Protests,1,0
+Rwanda,2002,Strategic developments,1,0
+Rwanda,2002,Violence against civilians,1,1
+Rwanda,2003,Strategic developments,1,0
+Rwanda,2003,Violence against civilians,3,3
+Rwanda,2004,Battles,1,16
+Rwanda,2004,Violence against civilians,1,10
+Rwanda,2005,Violence against civilians,3,4
+Rwanda,2006,Explosions/Remote violence,1,1
+Rwanda,2006,Strategic developments,1,0
+Rwanda,2006,Violence against civilians,9,18
+Rwanda,2007,Explosions/Remote violence,1,0
+Rwanda,2007,Protests,1,0
+Rwanda,2007,Violence against civilians,13,16
+Rwanda,2008,Battles,1,1
+Rwanda,2008,Explosions/Remote violence,2,1
+Rwanda,2008,Protests,6,0
+Rwanda,2008,Violence against civilians,3,7
+Rwanda,2009,Battles,1,3
+Rwanda,2009,Explosions/Remote violence,10,4
+Rwanda,2009,Protests,3,0
+Rwanda,2009,Riots,1,0
+Rwanda,2009,Violence against civilians,1,1
+Rwanda,2010,Battles,2,0
+Rwanda,2010,Explosions/Remote violence,9,14
+Rwanda,2010,Protests,1,0
+Rwanda,2010,Riots,1,0
+Rwanda,2010,Violence against civilians,38,7
+Rwanda,2011,Explosions/Remote violence,4,5
+Rwanda,2011,Violence against civilians,36,0
+Rwanda,2012,Battles,4,13
+Rwanda,2012,Explosions/Remote violence,5,2
+Rwanda,2012,Strategic developments,12,0
+Rwanda,2012,Violence against civilians,28,17
+Rwanda,2013,Battles,1,1
+Rwanda,2013,Explosions/Remote violence,12,7
+Rwanda,2013,Protests,4,0
+Rwanda,2013,Riots,1,0
+Rwanda,2013,Strategic developments,1,0
+Rwanda,2014,Battles,1,1
+Rwanda,2014,Explosions/Remote violence,3,1
+Rwanda,2014,Protests,4,0
+Rwanda,2014,Riots,1,2
+Rwanda,2014,Strategic developments,2,0
+Rwanda,2014,Violence against civilians,1,0
+Rwanda,2015,Battles,1,1
+Rwanda,2015,Protests,22,0
+Rwanda,2015,Riots,1,0
+Rwanda,2015,Strategic developments,2,0
+Rwanda,2015,Violence against civilians,3,3
+Rwanda,2016,Battles,5,6
+Rwanda,2016,Riots,1,0
+Rwanda,2016,Strategic developments,1,0
+Rwanda,2016,Violence against civilians,2,2
+Rwanda,2017,Riots,1,0
+Rwanda,2017,Strategic developments,2,0
+Rwanda,2017,Violence against civilians,4,4
+Rwanda,2018,Battles,3,12
+Rwanda,2018,Explosions/Remote violence,1,0
+Rwanda,2018,Protests,3,0
+Rwanda,2018,Riots,2,12
+Rwanda,2018,Strategic developments,6,0
+Rwanda,2018,Violence against civilians,19,25
+Rwanda,2019,Battles,8,26
+Rwanda,2019,Explosions/Remote violence,1,0
+Rwanda,2019,Protests,2,2
+Rwanda,2019,Strategic developments,2,0
+Rwanda,2019,Violence against civilians,40,57
+Rwanda,2020,Battles,1,4
+Rwanda,2020,Explosions/Remote violence,1,1
+Rwanda,2020,Protests,1,0
+Rwanda,2020,Riots,1,1
+Rwanda,2020,Strategic developments,6,0
+Rwanda,2020,Violence against civilians,37,57
+Rwanda,2021,Battles,7,8
+Rwanda,2021,Explosions/Remote violence,1,0
+Rwanda,2021,Protests,1,0
+Rwanda,2021,Riots,2,3
+Rwanda,2021,Strategic developments,3,0
+Rwanda,2021,Violence against civilians,19,20
+Rwanda,2022,Battles,5,5
+Rwanda,2022,Explosions/Remote violence,5,0
+Rwanda,2022,Protests,3,0
+Rwanda,2022,Riots,2,1
+Rwanda,2022,Strategic developments,3,0
+Rwanda,2022,Violence against civilians,11,10
+Rwanda,2023,Battles,2,1
+Rwanda,2023,Explosions/Remote violence,1,0
+Rwanda,2023,Protests,1,1
+Rwanda,2023,Riots,2,1
+Rwanda,2023,Strategic developments,6,0
+Rwanda,2023,Violence against civilians,9,5
+Rwanda,2024,Battles,1,1
+Rwanda,2024,Protests,2,0
+Rwanda,2024,Riots,1,0
+Rwanda,2024,Strategic developments,5,0
+Rwanda,2024,Violence against civilians,12,10
+Rwanda,2025,Battles,1,0
+Rwanda,2025,Explosions/Remote violence,2,13
+Rwanda,2025,Protests,3,0
+Rwanda,2025,Riots,1,1
+Rwanda,2025,Strategic developments,12,0
+Rwanda,2025,Violence against civilians,4,5
+Rwanda,2026,Protests,1,0
+Rwanda,2026,Strategic developments,11,0
+Rwanda,2026,Violence against civilians,1,0
+Somalia,2000,Battles,44,2
+Somalia,2000,Explosions/Remote violence,2,6
+Somalia,2000,Strategic developments,14,0
+Somalia,2000,Violence against civilians,35,20
+Somalia,2001,Battles,29,15
+Somalia,2001,Explosions/Remote violence,7,20
+Somalia,2001,Strategic developments,8,0
+Somalia,2001,Violence against civilians,23,37
+Somalia,2002,Battles,68,12
+Somalia,2002,Explosions/Remote violence,11,20
+Somalia,2002,Strategic developments,8,0
+Somalia,2002,Violence against civilians,28,51
+Somalia,2003,Battles,130,280
+Somalia,2003,Explosions/Remote violence,154,241
+Somalia,2003,Strategic developments,3,0
+Somalia,2003,Violence against civilians,101,246
+Somalia,2004,Battles,120,576
+Somalia,2004,Explosions/Remote violence,85,206
+Somalia,2004,Protests,1,0
+Somalia,2004,Riots,3,0
+Somalia,2004,Strategic developments,1,0
+Somalia,2004,Violence against civilians,124,141
+Somalia,2005,Battles,163,502
+Somalia,2005,Explosions/Remote violence,12,38
+Somalia,2005,Protests,40,0
+Somalia,2005,Riots,12,1
+Somalia,2005,Strategic developments,13,0
+Somalia,2005,Violence against civilians,169,22
+Somalia,2006,Battles,241,1092
+Somalia,2006,Explosions/Remote violence,20,53
+Somalia,2006,Protests,86,3
+Somalia,2006,Riots,23,6
+Somalia,2006,Strategic developments,49,0
+Somalia,2006,Violence against civilians,112,22
+Somalia,2007,Battles,637,1174
+Somalia,2007,Explosions/Remote violence,237,631
+Somalia,2007,Protests,41,0
+Somalia,2007,Riots,24,16
+Somalia,2007,Strategic developments,17,0
+Somalia,2007,Violence against civilians,361,229
+Somalia,2008,Battles,751,1194
+Somalia,2008,Explosions/Remote violence,217,572
+Somalia,2008,Protests,52,2
+Somalia,2008,Riots,14,9
+Somalia,2008,Strategic developments,54,0
+Somalia,2008,Violence against civilians,345,293
+Somalia,2009,Battles,286,634
+Somalia,2009,Explosions/Remote violence,114,337
+Somalia,2009,Protests,40,1
+Somalia,2009,Riots,12,25
+Somalia,2009,Strategic developments,124,0
+Somalia,2009,Violence against civilians,127,147
+Somalia,2010,Battles,660,2562
+Somalia,2010,Explosions/Remote violence,270,813
+Somalia,2010,Protests,75,1
+Somalia,2010,Riots,6,0
+Somalia,2010,Strategic developments,146,0
+Somalia,2010,Violence against civilians,150,270
+Somalia,2011,Battles,590,1271
+Somalia,2011,Explosions/Remote violence,286,384
+Somalia,2011,Protests,70,5
+Somalia,2011,Riots,19,5
+Somalia,2011,Strategic developments,226,7
+Somalia,2011,Violence against civilians,218,341
+Somalia,2012,Battles,892,2326
+Somalia,2012,Explosions/Remote violence,510,620
+Somalia,2012,Protests,76,4
+Somalia,2012,Riots,23,3
+Somalia,2012,Strategic developments,240,2
+Somalia,2012,Violence against civilians,418,433
+Somalia,2013,Battles,1481,1980
+Somalia,2013,Explosions/Remote violence,605,540
+Somalia,2013,Protests,172,4
+Somalia,2013,Riots,49,11
+Somalia,2013,Strategic developments,172,1
+Somalia,2013,Violence against civilians,662,627
+Somalia,2014,Battles,1537,2890
+Somalia,2014,Explosions/Remote violence,493,956
+Somalia,2014,Protests,158,5
+Somalia,2014,Riots,47,15
+Somalia,2014,Strategic developments,118,0
+Somalia,2014,Violence against civilians,581,596
+Somalia,2015,Battles,1247,2788
+Somalia,2015,Explosions/Remote violence,321,782
+Somalia,2015,Protests,136,1
+Somalia,2015,Riots,73,5
+Somalia,2015,Strategic developments,99,1
+Somalia,2015,Violence against civilians,482,560
+Somalia,2016,Battles,1143,3762
+Somalia,2016,Explosions/Remote violence,589,1531
+Somalia,2016,Protests,137,6
+Somalia,2016,Riots,77,9
+Somalia,2016,Strategic developments,181,12
+Somalia,2016,Violence against civilians,593,694
+Somalia,2017,Battles,1116,2645
+Somalia,2017,Explosions/Remote violence,776,2481
+Somalia,2017,Protests,127,4
+Somalia,2017,Riots,85,24
+Somalia,2017,Strategic developments,227,46
+Somalia,2017,Violence against civilians,706,886
+Somalia,2018,Battles,1475,3108
+Somalia,2018,Explosions/Remote violence,776,2070
+Somalia,2018,Protests,120,3
+Somalia,2018,Riots,34,7
+Somalia,2018,Strategic developments,205,48
+Somalia,2018,Violence against civilians,623,580
+Somalia,2019,Battles,1424,2413
+Somalia,2019,Explosions/Remote violence,833,1899
+Somalia,2019,Protests,87,2
+Somalia,2019,Riots,20,5
+Somalia,2019,Strategic developments,177,19
+Somalia,2019,Violence against civilians,574,697
+Somalia,2020,Battles,1655,2044
+Somalia,2020,Explosions/Remote violence,643,915
+Somalia,2020,Protests,134,3
+Somalia,2020,Riots,17,5
+Somalia,2020,Strategic developments,103,16
+Somalia,2020,Violence against civilians,469,478
+Somalia,2021,Battles,2091,2112
+Somalia,2021,Explosions/Remote violence,568,893
+Somalia,2021,Protests,82,0
+Somalia,2021,Riots,9,1
+Somalia,2021,Strategic developments,70,27
+Somalia,2021,Violence against civilians,369,384
+Somalia,2022,Battles,2111,4717
+Somalia,2022,Explosions/Remote violence,634,1524
+Somalia,2022,Protests,80,21
+Somalia,2022,Riots,16,59
+Somalia,2022,Strategic developments,330,12
+Somalia,2022,Violence against civilians,422,462
+Somalia,2023,Battles,1954,6912
+Somalia,2023,Explosions/Remote violence,790,1741
+Somalia,2023,Protests,124,3
+Somalia,2023,Riots,15,4
+Somalia,2023,Strategic developments,477,22
+Somalia,2023,Violence against civilians,411,461
+Somalia,2024,Battles,1781,3979
+Somalia,2024,Explosions/Remote violence,665,1273
+Somalia,2024,Protests,141,10
+Somalia,2024,Riots,24,3
+Somalia,2024,Strategic developments,463,16
+Somalia,2024,Violence against civilians,351,326
+Somalia,2025,Battles,2792,6687
+Somalia,2025,Explosions/Remote violence,945,2636
+Somalia,2025,Protests,363,9
+Somalia,2025,Riots,83,35
+Somalia,2025,Strategic developments,1278,38
+Somalia,2025,Violence against civilians,652,415
+Somalia,2026,Battles,2942,3374
+Somalia,2026,Explosions/Remote violence,921,2220
+Somalia,2026,Protests,601,10
+Somalia,2026,Riots,40,25
+Somalia,2026,Strategic developments,697,0
+Somalia,2026,Violence against civilians,651,341
+South Sudan,2011,Battles,23,507
+South Sudan,2011,Explosions/Remote violence,8,72
+South Sudan,2011,Protests,1,0
+South Sudan,2011,Strategic developments,4,0
+South Sudan,2011,Violence against civilians,30,4297
+South Sudan,2012,Battles,63,584
+South Sudan,2012,Explosions/Remote violence,31,37
+South Sudan,2012,Protests,13,8
+South Sudan,2012,Riots,4,16
+South Sudan,2012,Strategic developments,17,0
+South Sudan,2012,Violence against civilians,87,491
+South Sudan,2013,Battles,158,1525
+South Sudan,2013,Explosions/Remote violence,8,13
+South Sudan,2013,Protests,10,0
+South Sudan,2013,Riots,3,0
+South Sudan,2013,Strategic developments,32,0
+South Sudan,2013,Violence against civilians,216,2980
+South Sudan,2014,Battles,523,4302
+South Sudan,2014,Explosions/Remote violence,45,81
+South Sudan,2014,Protests,46,5
+South Sudan,2014,Riots,23,6
+South Sudan,2014,Strategic developments,88,0
+South Sudan,2014,Violence against civilians,264,1866
+South Sudan,2015,Battles,427,2268
+South Sudan,2015,Explosions/Remote violence,66,61
+South Sudan,2015,Protests,31,0
+South Sudan,2015,Riots,15,23
+South Sudan,2015,Strategic developments,33,0
+South Sudan,2015,Violence against civilians,316,1215
+South Sudan,2016,Battles,458,2829
+South Sudan,2016,Explosions/Remote violence,36,46
+South Sudan,2016,Protests,29,0
+South Sudan,2016,Riots,26,1
+South Sudan,2016,Strategic developments,80,0
+South Sudan,2016,Violence against civilians,414,982
+South Sudan,2017,Battles,608,3305
+South Sudan,2017,Explosions/Remote violence,28,18
+South Sudan,2017,Protests,36,0
+South Sudan,2017,Riots,11,4
+South Sudan,2017,Strategic developments,115,0
+South Sudan,2017,Violence against civilians,420,1389
+South Sudan,2018,Battles,437,1149
+South Sudan,2018,Explosions/Remote violence,14,30
+South Sudan,2018,Protests,17,0
+South Sudan,2018,Riots,13,5
+South Sudan,2018,Strategic developments,82,0
+South Sudan,2018,Violence against civilians,322,544
+South Sudan,2019,Battles,198,801
+South Sudan,2019,Explosions/Remote violence,10,8
+South Sudan,2019,Protests,19,0
+South Sudan,2019,Riots,12,4
+South Sudan,2019,Strategic developments,27,0
+South Sudan,2019,Violence against civilians,301,951
+South Sudan,2020,Battles,398,1744
+South Sudan,2020,Explosions/Remote violence,11,12
+South Sudan,2020,Protests,40,0
+South Sudan,2020,Riots,23,8
+South Sudan,2020,Strategic developments,13,0
+South Sudan,2020,Violence against civilians,422,687
+South Sudan,2021,Battles,697,1946
+South Sudan,2021,Explosions/Remote violence,16,15
+South Sudan,2021,Protests,40,0
+South Sudan,2021,Riots,50,13
+South Sudan,2021,Strategic developments,164,0
+South Sudan,2021,Violence against civilians,993,1751
+South Sudan,2022,Battles,733,2025
+South Sudan,2022,Explosions/Remote violence,27,16
+South Sudan,2022,Protests,51,1
+South Sudan,2022,Riots,48,13
+South Sudan,2022,Strategic developments,375,0
+South Sudan,2022,Violence against civilians,969,1844
+South Sudan,2023,Battles,523,1474
+South Sudan,2023,Explosions/Remote violence,8,19
+South Sudan,2023,Protests,63,0
+South Sudan,2023,Riots,41,14
+South Sudan,2023,Strategic developments,296,12
+South Sudan,2023,Violence against civilians,886,1411
+South Sudan,2024,Battles,510,1281
+South Sudan,2024,Explosions/Remote violence,11,5
+South Sudan,2024,Protests,42,0
+South Sudan,2024,Riots,31,11
+South Sudan,2024,Strategic developments,187,0
+South Sudan,2024,Violence against civilians,683,990
+South Sudan,2025,Battles,732,2120
+South Sudan,2025,Explosions/Remote violence,179,137
+South Sudan,2025,Protests,41,9
+South Sudan,2025,Riots,19,25
+South Sudan,2025,Strategic developments,295,0
+South Sudan,2025,Violence against civilians,799,971
+South Sudan,2026,Battles,571,2460
+South Sudan,2026,Explosions/Remote violence,34,24
+South Sudan,2026,Protests,19,0
+South Sudan,2026,Riots,12,6
+South Sudan,2026,Strategic developments,192,3
+South Sudan,2026,Violence against civilians,456,810
+Sudan,2000,Battles,114,2907
+Sudan,2000,Explosions/Remote violence,69,99
+Sudan,2000,Protests,9,1
+Sudan,2000,Riots,15,4
+Sudan,2000,Strategic developments,8,0
+Sudan,2000,Violence against civilians,18,98
+Sudan,2001,Battles,125,4143
+Sudan,2001,Explosions/Remote violence,46,51
+Sudan,2001,Protests,16,0
+Sudan,2001,Riots,11,11
+Sudan,2001,Strategic developments,6,0
+Sudan,2001,Violence against civilians,23,61
+Sudan,2002,Battles,174,5808
+Sudan,2002,Explosions/Remote violence,59,1630
+Sudan,2002,Protests,11,0
+Sudan,2002,Riots,7,4
+Sudan,2002,Strategic developments,4,0
+Sudan,2002,Violence against civilians,88,1894
+Sudan,2003,Battles,74,4469
+Sudan,2003,Explosions/Remote violence,35,561
+Sudan,2003,Protests,5,0
+Sudan,2003,Riots,7,1
+Sudan,2003,Strategic developments,4,0
+Sudan,2003,Violence against civilians,91,3337
+Sudan,2004,Battles,149,4406
+Sudan,2004,Explosions/Remote violence,75,2341
+Sudan,2004,Protests,3,0
+Sudan,2004,Riots,3,4
+Sudan,2004,Strategic developments,17,0
+Sudan,2004,Violence against civilians,311,4484
+Sudan,2005,Battles,105,773
+Sudan,2005,Explosions/Remote violence,16,131
+Sudan,2005,Protests,3,21
+Sudan,2005,Riots,16,182
+Sudan,2005,Strategic developments,13,0
+Sudan,2005,Violence against civilians,183,787
+Sudan,2006,Battles,71,724
+Sudan,2006,Explosions/Remote violence,13,24
+Sudan,2006,Protests,1,0
+Sudan,2006,Riots,9,6
+Sudan,2006,Strategic developments,12,0
+Sudan,2006,Violence against civilians,107,928
+Sudan,2007,Battles,57,983
+Sudan,2007,Explosions/Remote violence,12,30
+Sudan,2007,Protests,1,0
+Sudan,2007,Strategic developments,10,0
+Sudan,2007,Violence against civilians,62,1130
+Sudan,2008,Battles,132,1041
+Sudan,2008,Explosions/Remote violence,39,222
+Sudan,2008,Protests,3,0
+Sudan,2008,Riots,10,7
+Sudan,2008,Strategic developments,25,0
+Sudan,2008,Violence against civilians,108,859
+Sudan,2009,Battles,123,1316
+Sudan,2009,Explosions/Remote violence,25,19
+Sudan,2009,Protests,3,0
+Sudan,2009,Riots,14,0
+Sudan,2009,Strategic developments,17,0
+Sudan,2009,Violence against civilians,165,1517
+Sudan,2010,Battles,134,1361
+Sudan,2010,Explosions/Remote violence,14,122
+Sudan,2010,Protests,13,2
+Sudan,2010,Riots,5,0
+Sudan,2010,Strategic developments,10,0
+Sudan,2010,Violence against civilians,105,271
+Sudan,2011,Battles,133,1945
+Sudan,2011,Explosions/Remote violence,35,71
+Sudan,2011,Protests,38,1
+Sudan,2011,Riots,10,3
+Sudan,2011,Strategic developments,16,0
+Sudan,2011,Violence against civilians,103,2024
+Sudan,2012,Battles,184,1858
+Sudan,2012,Explosions/Remote violence,199,258
+Sudan,2012,Protests,105,11
+Sudan,2012,Riots,25,9
+Sudan,2012,Strategic developments,42,0
+Sudan,2012,Violence against civilians,188,175
+Sudan,2013,Battles,320,5596
+Sudan,2013,Explosions/Remote violence,154,519
+Sudan,2013,Protests,118,108
+Sudan,2013,Riots,37,233
+Sudan,2013,Strategic developments,61,0
+Sudan,2013,Violence against civilians,348,396
+Sudan,2014,Battles,268,3088
+Sudan,2014,Explosions/Remote violence,151,225
+Sudan,2014,Protests,171,13
+Sudan,2014,Riots,29,2
+Sudan,2014,Strategic developments,111,0
+Sudan,2014,Violence against civilians,634,856
+Sudan,2015,Battles,311,2445
+Sudan,2015,Explosions/Remote violence,201,256
+Sudan,2015,Protests,131,5
+Sudan,2015,Riots,29,4
+Sudan,2015,Strategic developments,41,0
+Sudan,2015,Violence against civilians,655,746
+Sudan,2016,Battles,265,2901
+Sudan,2016,Explosions/Remote violence,315,294
+Sudan,2016,Protests,166,3
+Sudan,2016,Riots,41,24
+Sudan,2016,Strategic developments,77,0
+Sudan,2016,Violence against civilians,558,666
+Sudan,2017,Battles,154,857
+Sudan,2017,Explosions/Remote violence,27,33
+Sudan,2017,Protests,146,2
+Sudan,2017,Riots,43,32
+Sudan,2017,Strategic developments,79,0
+Sudan,2017,Violence against civilians,374,351
+Sudan,2018,Battles,153,703
+Sudan,2018,Explosions/Remote violence,32,28
+Sudan,2018,Protests,158,9
+Sudan,2018,Riots,44,28
+Sudan,2018,Strategic developments,62,0
+Sudan,2018,Violence against civilians,291,287
+Sudan,2019,Battles,104,326
+Sudan,2019,Explosions/Remote violence,7,17
+Sudan,2019,Protests,1103,180
+Sudan,2019,Riots,66,33
+Sudan,2019,Strategic developments,46,3
+Sudan,2019,Violence against civilians,264,222
+Sudan,2020,Battles,145,558
+Sudan,2020,Explosions/Remote violence,7,13
+Sudan,2020,Protests,504,18
+Sudan,2020,Riots,73,16
+Sudan,2020,Strategic developments,29,0
+Sudan,2020,Violence against civilians,254,346
+Sudan,2021,Battles,205,1035
+Sudan,2021,Explosions/Remote violence,11,13
+Sudan,2021,Protests,832,56
+Sudan,2021,Riots,85,28
+Sudan,2021,Strategic developments,50,0
+Sudan,2021,Violence against civilians,408,525
+Sudan,2022,Battles,228,1479
+Sudan,2022,Explosions/Remote violence,17,34
+Sudan,2022,Protests,1799,74
+Sudan,2022,Riots,58,17
+Sudan,2022,Strategic developments,180,0
+Sudan,2022,Violence against civilians,500,557
+Sudan,2023,Battles,2605,10489
+Sudan,2023,Explosions/Remote violence,1218,2167
+Sudan,2023,Protests,551,10
+Sudan,2023,Riots,44,11
+Sudan,2023,Strategic developments,1248,0
+Sudan,2023,Violence against civilians,1098,2298
+Sudan,2024,Battles,1945,7378
+Sudan,2024,Explosions/Remote violence,2110,3696
+Sudan,2024,Protests,72,1
+Sudan,2024,Riots,9,6
+Sudan,2024,Strategic developments,1640,12
+Sudan,2024,Violence against civilians,1871,3910
+Sudan,2025,Battles,1292,8622
+Sudan,2025,Explosions/Remote violence,1354,5397
+Sudan,2025,Protests,175,0
+Sudan,2025,Riots,12,17
+Sudan,2025,Strategic developments,1369,1
+Sudan,2025,Violence against civilians,1247,4722
+Sudan,2026,Battles,778,3883
+Sudan,2026,Explosions/Remote violence,1301,4757
+Sudan,2026,Protests,123,0
+Sudan,2026,Riots,28,10
+Sudan,2026,Strategic developments,860,0
+Sudan,2026,Violence against civilians,730,1224
+Tanzania,2000,Battles,2,21
+Tanzania,2000,Explosions/Remote violence,6,0
+Tanzania,2000,Riots,1,5
+Tanzania,2000,Strategic developments,1,1
+Tanzania,2000,Violence against civilians,7,39
+Tanzania,2001,Battles,2,4
+Tanzania,2001,Explosions/Remote violence,6,100
+Tanzania,2001,Protests,8,0
+Tanzania,2001,Riots,4,0
+Tanzania,2001,Strategic developments,1,0
+Tanzania,2001,Violence against civilians,12,33
+Tanzania,2002,Battles,2,80
+Tanzania,2002,Protests,3,0
+Tanzania,2002,Riots,1,1
+Tanzania,2002,Strategic developments,5,0
+Tanzania,2002,Violence against civilians,13,99
+Tanzania,2003,Battles,2,3
+Tanzania,2003,Explosions/Remote violence,1,0
+Tanzania,2003,Protests,4,0
+Tanzania,2003,Riots,1,0
+Tanzania,2004,Battles,7,4
+Tanzania,2004,Explosions/Remote violence,3,0
+Tanzania,2004,Protests,4,0
+Tanzania,2004,Riots,2,0
+Tanzania,2004,Strategic developments,3,0
+Tanzania,2004,Violence against civilians,16,13
+Tanzania,2005,Battles,4,2
+Tanzania,2005,Explosions/Remote violence,1,0
+Tanzania,2005,Protests,7,0
+Tanzania,2005,Riots,28,8
+Tanzania,2005,Strategic developments,2,0
+Tanzania,2005,Violence against civilians,25,7
+Tanzania,2006,Battles,4,2
+Tanzania,2006,Protests,4,0
+Tanzania,2006,Riots,4,2
+Tanzania,2006,Violence against civilians,4,8
+Tanzania,2007,Battles,1,1
+Tanzania,2007,Strategic developments,1,0
+Tanzania,2007,Violence against civilians,5,7
+Tanzania,2008,Battles,2,5
+Tanzania,2008,Protests,7,0
+Tanzania,2008,Riots,5,0
+Tanzania,2008,Strategic developments,1,0
+Tanzania,2008,Violence against civilians,11,2
+Tanzania,2009,Protests,2,0
+Tanzania,2009,Riots,3,1
+Tanzania,2009,Strategic developments,1,22
+Tanzania,2009,Violence against civilians,4,8
+Tanzania,2010,Protests,1,0
+Tanzania,2010,Strategic developments,1,0
+Tanzania,2010,Violence against civilians,3,21
+Tanzania,2011,Battles,9,15
+Tanzania,2011,Protests,13,5
+Tanzania,2011,Riots,10,7
+Tanzania,2011,Strategic developments,3,0
+Tanzania,2011,Violence against civilians,11,9
+Tanzania,2012,Battles,2,2
+Tanzania,2012,Explosions/Remote violence,1,7
+Tanzania,2012,Protests,28,5
+Tanzania,2012,Riots,27,16
+Tanzania,2012,Strategic developments,6,0
+Tanzania,2012,Violence against civilians,27,27
+Tanzania,2013,Battles,5,7
+Tanzania,2013,Explosions/Remote violence,3,7
+Tanzania,2013,Protests,12,0
+Tanzania,2013,Riots,28,21
+Tanzania,2013,Strategic developments,6,0
+Tanzania,2013,Violence against civilians,22,10
+Tanzania,2014,Battles,8,18
+Tanzania,2014,Explosions/Remote violence,10,6
+Tanzania,2014,Protests,18,0
+Tanzania,2014,Riots,17,12
+Tanzania,2014,Strategic developments,3,0
+Tanzania,2014,Violence against civilians,13,1
+Tanzania,2015,Battles,11,25
+Tanzania,2015,Explosions/Remote violence,3,0
+Tanzania,2015,Protests,22,0
+Tanzania,2015,Riots,24,6
+Tanzania,2015,Strategic developments,9,0
+Tanzania,2015,Violence against civilians,7,3
+Tanzania,2016,Battles,5,24
+Tanzania,2016,Explosions/Remote violence,2,0
+Tanzania,2016,Protests,6,0
+Tanzania,2016,Riots,26,6
+Tanzania,2016,Strategic developments,5,0
+Tanzania,2016,Violence against civilians,11,17
+Tanzania,2017,Battles,9,40
+Tanzania,2017,Explosions/Remote violence,2,3
+Tanzania,2017,Protests,6,0
+Tanzania,2017,Riots,8,210
+Tanzania,2017,Strategic developments,7,0
+Tanzania,2017,Violence against civilians,54,26
+Tanzania,2018,Battles,4,18
+Tanzania,2018,Protests,12,1
+Tanzania,2018,Riots,14,14
+Tanzania,2018,Strategic developments,8,0
+Tanzania,2018,Violence against civilians,17,8
+Tanzania,2019,Battles,2,3
+Tanzania,2019,Explosions/Remote violence,1,1
+Tanzania,2019,Protests,9,0
+Tanzania,2019,Riots,11,18
+Tanzania,2019,Strategic developments,8,0
+Tanzania,2019,Violence against civilians,23,25
+Tanzania,2020,Battles,2,22
+Tanzania,2020,Protests,4,0
+Tanzania,2020,Riots,15,7
+Tanzania,2020,Strategic developments,10,0
+Tanzania,2020,Violence against civilians,32,18
+Tanzania,2021,Battles,5,16
+Tanzania,2021,Protests,18,0
+Tanzania,2021,Riots,16,9
+Tanzania,2021,Strategic developments,15,0
+Tanzania,2021,Violence against civilians,29,19
+Tanzania,2022,Battles,1,6
+Tanzania,2022,Protests,13,0
+Tanzania,2022,Riots,16,6
+Tanzania,2022,Strategic developments,16,0
+Tanzania,2022,Violence against civilians,32,28
+Tanzania,2023,Battles,1,0
+Tanzania,2023,Protests,16,1
+Tanzania,2023,Riots,27,14
+Tanzania,2023,Strategic developments,7,0
+Tanzania,2023,Violence against civilians,32,9
+Tanzania,2024,Battles,1,0
+Tanzania,2024,Protests,36,0
+Tanzania,2024,Riots,27,22
+Tanzania,2024,Strategic developments,12,0
+Tanzania,2024,Violence against civilians,55,18
+Tanzania,2025,Battles,2,13
+Tanzania,2025,Protests,78,13
+Tanzania,2025,Riots,114,42
+Tanzania,2025,Strategic developments,111,0
+Tanzania,2025,Violence against civilians,134,70
+Tanzania,2026,Protests,49,0
+Tanzania,2026,Riots,62,38
+Tanzania,2026,Strategic developments,88,0
+Tanzania,2026,Violence against civilians,48,9
+Uganda,2000,Battles,100,699
+Uganda,2000,Explosions/Remote violence,6,21
+Uganda,2000,Protests,1,0
+Uganda,2000,Strategic developments,27,0
+Uganda,2000,Violence against civilians,92,421
+Uganda,2001,Battles,54,81
+Uganda,2001,Explosions/Remote violence,7,1
+Uganda,2001,Protests,2,0
+Uganda,2001,Riots,4,0
+Uganda,2001,Strategic developments,22,0
+Uganda,2001,Violence against civilians,47,47
+Uganda,2002,Battles,240,1046
+Uganda,2002,Explosions/Remote violence,1,6
+Uganda,2002,Protests,3,1
+Uganda,2002,Riots,6,10
+Uganda,2002,Strategic developments,13,0
+Uganda,2002,Violence against civilians,214,798
+Uganda,2003,Battles,278,956
+Uganda,2003,Explosions/Remote violence,27,59
+Uganda,2003,Riots,13,3
+Uganda,2003,Strategic developments,61,0
+Uganda,2003,Violence against civilians,338,1821
+Uganda,2004,Battles,212,574
+Uganda,2004,Explosions/Remote violence,5,9
+Uganda,2004,Protests,3,0
+Uganda,2004,Riots,8,4
+Uganda,2004,Strategic developments,41,0
+Uganda,2004,Violence against civilians,106,828
+Uganda,2005,Battles,186,660
+Uganda,2005,Protests,10,0
+Uganda,2005,Riots,5,15
+Uganda,2005,Strategic developments,15,0
+Uganda,2005,Violence against civilians,81,441
+Uganda,2006,Battles,114,444
+Uganda,2006,Explosions/Remote violence,1,8
+Uganda,2006,Protests,4,0
+Uganda,2006,Riots,5,0
+Uganda,2006,Strategic developments,7,0
+Uganda,2006,Violence against civilians,145,247
+Uganda,2007,Battles,39,207
+Uganda,2007,Protests,7,0
+Uganda,2007,Riots,17,19
+Uganda,2007,Strategic developments,3,0
+Uganda,2007,Violence against civilians,30,82
+Uganda,2008,Battles,27,71
+Uganda,2008,Explosions/Remote violence,1,0
+Uganda,2008,Protests,10,0
+Uganda,2008,Riots,14,4
+Uganda,2008,Strategic developments,5,0
+Uganda,2008,Violence against civilians,35,99
+Uganda,2009,Battles,32,79
+Uganda,2009,Explosions/Remote violence,1,1
+Uganda,2009,Protests,15,0
+Uganda,2009,Riots,40,40
+Uganda,2009,Strategic developments,5,0
+Uganda,2009,Violence against civilians,26,38
+Uganda,2010,Battles,25,127
+Uganda,2010,Explosions/Remote violence,2,79
+Uganda,2010,Protests,16,2
+Uganda,2010,Riots,27,6
+Uganda,2010,Strategic developments,3,0
+Uganda,2010,Violence against civilians,49,75
+Uganda,2011,Battles,9,5
+Uganda,2011,Protests,42,1
+Uganda,2011,Riots,33,10
+Uganda,2011,Strategic developments,9,0
+Uganda,2011,Violence against civilians,41,13
+Uganda,2012,Battles,7,9
+Uganda,2012,Protests,53,0
+Uganda,2012,Riots,35,5
+Uganda,2012,Strategic developments,22,0
+Uganda,2012,Violence against civilians,24,6
+Uganda,2013,Battles,6,24
+Uganda,2013,Protests,52,1
+Uganda,2013,Riots,34,0
+Uganda,2013,Strategic developments,12,0
+Uganda,2013,Violence against civilians,15,9
+Uganda,2014,Battles,13,99
+Uganda,2014,Explosions/Remote violence,1,0
+Uganda,2014,Protests,24,0
+Uganda,2014,Riots,21,6
+Uganda,2014,Strategic developments,12,0
+Uganda,2014,Violence against civilians,43,90
+Uganda,2015,Battles,12,7
+Uganda,2015,Explosions/Remote violence,2,2
+Uganda,2015,Protests,77,0
+Uganda,2015,Riots,76,8
+Uganda,2015,Strategic developments,17,0
+Uganda,2015,Violence against civilians,31,12
+Uganda,2016,Battles,26,238
+Uganda,2016,Explosions/Remote violence,3,4
+Uganda,2016,Protests,55,0
+Uganda,2016,Riots,92,14
+Uganda,2016,Strategic developments,34,0
+Uganda,2016,Violence against civilians,36,22
+Uganda,2017,Battles,18,27
+Uganda,2017,Explosions/Remote violence,4,0
+Uganda,2017,Protests,72,1
+Uganda,2017,Riots,67,8
+Uganda,2017,Strategic developments,20,0
+Uganda,2017,Violence against civilians,48,36
+Uganda,2018,Battles,18,20
+Uganda,2018,Explosions/Remote violence,2,1
+Uganda,2018,Protests,76,3
+Uganda,2018,Riots,129,48
+Uganda,2018,Strategic developments,37,0
+Uganda,2018,Violence against civilians,102,69
+Uganda,2019,Battles,25,26
+Uganda,2019,Protests,100,2
+Uganda,2019,Riots,141,71
+Uganda,2019,Strategic developments,10,1
+Uganda,2019,Violence against civilians,92,62
+Uganda,2020,Battles,73,117
+Uganda,2020,Explosions/Remote violence,1,0
+Uganda,2020,Protests,135,0
+Uganda,2020,Riots,240,133
+Uganda,2020,Strategic developments,28,2
+Uganda,2020,Violence against civilians,220,47
+Uganda,2021,Battles,82,180
+Uganda,2021,Explosions/Remote violence,15,17
+Uganda,2021,Protests,425,4
+Uganda,2021,Riots,294,166
+Uganda,2021,Strategic developments,92,7
+Uganda,2021,Violence against civilians,252,133
+Uganda,2022,Battles,89,138
+Uganda,2022,Explosions/Remote violence,6,3
+Uganda,2022,Protests,150,1
+Uganda,2022,Riots,218,126
+Uganda,2022,Strategic developments,61,0
+Uganda,2022,Violence against civilians,154,105
+Uganda,2023,Battles,47,61
+Uganda,2023,Explosions/Remote violence,4,0
+Uganda,2023,Protests,112,1
+Uganda,2023,Riots,191,146
+Uganda,2023,Strategic developments,68,0
+Uganda,2023,Violence against civilians,143,152
+Uganda,2024,Battles,18,25
+Uganda,2024,Explosions/Remote violence,3,3
+Uganda,2024,Protests,129,3
+Uganda,2024,Riots,190,127
+Uganda,2024,Strategic developments,32,0
+Uganda,2024,Violence against civilians,81,84
+Uganda,2025,Battles,24,41
+Uganda,2025,Explosions/Remote violence,2,3
+Uganda,2025,Protests,111,0
+Uganda,2025,Riots,157,95
+Uganda,2025,Strategic developments,84,0
+Uganda,2025,Violence against civilians,99,60
+Uganda,2026,Battles,14,17
+Uganda,2026,Protests,86,3
+Uganda,2026,Riots,177,89
+Uganda,2026,Strategic developments,154,3
+Uganda,2026,Violence against civilians,99,60

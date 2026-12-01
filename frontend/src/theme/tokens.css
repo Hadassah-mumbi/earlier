@@ -1,0 +1,12 @@
+/* Palette tokens (from the supplied colour palette image). These are the ONLY place colours are written as hex.
+   Components use var(--token) or the JS theme object (theme.js), which reads these same variables at runtime. */
+:root {
+  --bg-deep: #1A1E0D;        /* Jungle Shade: page + map background, darkest tone */
+  --bg-panel: #353D13;       /* Palm Canopy: side panels / cards */
+  --text-primary: #BFAB72;   /* Weathered Sand */
+  --text-muted: #A87B36;     /* Sunbaked Bamboo (use on deep backgrounds or for large text) */
+  --accent-warm: #A87B36;    /* Sunbaked Bamboo: origin dots, CTAs, highlights, predicted arcs */
+  --accent-cool: #626B2D;    /* Olive Drift: host rings, secondary flows */
+  --accent-alert: #A3431D;   /* Rusty Fin: high surge risk / urgent states */
+  --grid: #626B2D;           /* Olive Drift: borders, dividers, timeline track */
+}

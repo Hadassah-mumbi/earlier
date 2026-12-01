@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+scikit-learn==1.9.1
+plotly
+joblib
+fastapi
+uvicorn[standard]
+psycopg[binary]
+bcrypt
+PyJWT
+
+# Test dependencies
+pytest
+httpx
